@@ -1,0 +1,31 @@
+{
+  "name": "whatsapp-media-downloader",
+  "version": "1.0.0",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder"
+  },
+  "dependencies": {
+    "electron-store": "^8.0.0",
+    "fs-extra": "^11.1.1",
+    "p-debounce": "^4.0.0",
+    "puppeteer": "^24.31.0"
+  },
+  "devDependencies": {
+    "electron": "^39.2.4",
+    "electron-builder": "^26.0.12"
+  },
+  "build": {
+    "appId": "com.example.whatsappmediadownloader",
+    "productName": "WhatsApp Media Downloader",
+    "files": [
+      "**/*"
+    ],
+    "win": {
+      "target": [
+        "nsis"
+      ]
+    }
+  }
+}

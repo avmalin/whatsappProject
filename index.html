@@ -1,0 +1,44 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>WhatsApp Media Downloader</title>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self' 'unsafe-inline' https:;">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <h1>WhatsApp Media Downloader</h1>
+
+    <div class="row">
+      <button id="openBtn">Open WhatsApp Web</button>
+      <button id="refreshBtn">Refresh groups</button>
+    </div>
+
+    <div class="row">
+      <div class="col">
+        <h3>Groups</h3>
+        <select id="groupsList" size="10"></select>
+      </div>
+
+      <div class="col">
+        <h3>Media types</h3>
+        <label><input type="checkbox" id="images" checked> Images</label><br>
+        <label><input type="checkbox" id="videos" checked> Videos</label><br>
+        <label><input type="checkbox" id="gifs" checked> GIFs</label><br>
+        <label><input type="checkbox" id="audio" checked> Audio</label><br>
+        <label><input type="checkbox" id="documents" checked> Documents</label>
+
+        <div style="margin-top:12px">
+          <button id="downloadBtn">Download selected</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="status">Status: idle</div>
+    <div id="progress"></div>
+  </div>
+
+  <script src="renderer.js"></script>
+</body>
+</html>
